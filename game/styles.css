@@ -1,0 +1,79 @@
+/* Lullock — soft, low-contrast, readable as the room darkens. */
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #101623;
+  overflow: hidden;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #cfd6e4;
+}
+
+#stage {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+}
+
+#sky {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  cursor: grab;
+  touch-action: none;
+}
+
+#sky.dragging { cursor: grabbing; }
+
+#words {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 12vh;
+  text-align: center;
+  font-size: clamp(18px, 2.4vw, 28px);
+  font-style: italic;
+  letter-spacing: 0.04em;
+  color: #d8deea;
+  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.55);
+  pointer-events: none;
+  padding: 0 24px;
+}
+
+#hint {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 22px;
+  text-align: center;
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  color: #8d97ad;
+  pointer-events: none;
+  padding: 0 16px;
+}
+
+#again {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 7vh;
+  background: transparent;
+  border: 1px solid rgba(216, 222, 234, 0.45);
+  border-radius: 999px;
+  color: #d8deea;
+  font-family: inherit;
+  font-size: 15px;
+  font-style: italic;
+  letter-spacing: 0.05em;
+  padding: 10px 22px;
+  cursor: pointer;
+}
+
+#again:hover { border-color: rgba(216, 222, 234, 0.9); }

@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullock — a bedtime puzzle</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="sky" width="1280" height="800" aria-label="Lullock bedtime puzzle: a slowly turning ring of stars"></canvas>
+  <div id="words" aria-live="polite"></div>
+  <div id="hint">drag a drifting star onto its faint outline &middot; arrow keys turn the chosen star &middot; sound on</div>
+  <button id="again" type="button" hidden>once more, from the beginning</button>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
